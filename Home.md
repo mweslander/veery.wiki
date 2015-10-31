@@ -13,3 +13,8 @@ Enter **Veely**. A program do all the obnoxious legwork for me. Veely will know,
 
 #### Why this tech stack?
 Who am I to argue with [Atwood's law](https://en.wikipedia.org/wiki/Jeff_Atwood)? For the sake of learning some new technologies, we'll use NodeJS and React and an [Isomorphic JavaScript](http://nerds.airbnb.com/isomorphic-javascript-future-web-apps/) pattern. This whole project is really about learning these technologies without having to build another TODO app. Oh, and [Sketch](https://www.sketchapp.com/)! Let's give that a go. We'll include those design files here too.
+
+### How?
+Brainstorming is so much fun. It's going to be a challenge not inviting scope creep, but we're going to start with something super specific.
+
+#### Roadmap
